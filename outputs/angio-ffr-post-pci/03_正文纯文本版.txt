@@ -1,0 +1,103 @@
+Angio-FFR 术后计算的技术可行性及验证边界
+
+Angio-FFR 以冠状动脉造影图像为基础，通过血管几何重建，结合造影血流速度、主动脉压力等边界条件及计算流体力学模型，估算冠状动脉沿程压力变化及远端压力比，从而在不使用压力导丝、部分平台亦无需药物诱导最大充血的条件下，获得与导丝 FFR 相对应的造影衍生估计值。在 PCI 术前中等程度狭窄的功能学判断中，该类方法已在以导丝 FFR 为参照的多中心研究中显示出较好的诊断表现，如 FAVOR II China 研究中 QFR 的血管水平准确率为 92.7%[51]，FAST-FFR 研究中 FFRangio 的准确率为 92%[52]。然而，支架植入后血管几何形态、管腔面积与血流状态均已改变，术前证据仅构成术后应用的间接技术基础，其测量性能不能直接外推至支架植入后场景。
+
+术后 Angio-FFR 的验证证据主要来自基于 PCI 终末造影的直接计算。DOCTORS 研究人群中，术后 QFR 与术后导丝 FFR 的相关系数为 0.79（95%CI 0.70～0.86）[57]；FAST POST 研究纳入 100 例患者，术后 vFFR 与微导管 FFR 的均值分别为 0.91±0.06 和 0.91±0.07，相关系数为 0.88，以微导管 FFR<0.90 为参照时 AUC 为 0.98[58]；caFFR 与导丝 FFR 在术前（105 处测量）和术后（65 处测量）的相关系数分别为 0.77 和 0.82[59]。上述结果提示，基于终末造影直接计算所得指标与有创测量总体呈中等至较强相关；但相关系数仅反映线性关联，不足以代表测量一致性，且现有研究多为单中心回顾性或事后分析，术后样本量普遍偏小，参照标准（导丝与微导管）及判读阈值（0.80 与 0.90）亦不统一。一项纳入 13 项队列研究、6961 例患者的荟萃分析显示术后 Angio-FFR 与远期不良事件相关[新增1]，但预后关联属于结局层面的证据，不能替代对测量准确性的诊断学验证。
+
+术后计算的可行性同时受终末造影图像质量与模型边界条件的双重制约。SYNTAX II 研究的事后分析中，968 支接受治疗的血管仅 771 支可完成术后 QFR 计算，可计算率为 79.6%，其余约五分之一因图像质量不足或缺乏合适造影体位而无法分析[61]。需要双体位重建的平台通常要求两个投照角度分离充分、血管显影清晰且分支重叠较少，并需患者特异性的主动脉压力或血流边界信息；而临床 PCI 终末造影以确认支架释放结果为采集目的，其体位与图像质量未必满足离线 Angio-FFR 分析的要求。边界条件的影响已被定量刻画：在 AccuFFRangio 的计算条件验证研究中，标准条件下准确率为 93.91%、AUC 为 0.971，改用固定主动脉压（100 mmHg）、固定入口流速（0.35 m/s）或单体位重建后，准确率分别降至 86.52%、81.74% 和 83.48%，AUC 相应降至 0.928、0.892 和 0.870[53]；另一项 300 例研究中，以固定主动脉压替代患者实测值使准确率由 93.7% 降至 87%，敏感度则由 90% 降至 57.5%[55]。可见边界条件简化对特异度的影响相对有限，而主要以敏感度下降的形式削弱功能学异常的检出能力——这一特征在以识别术后残余缺血为目的的场景中尤应重视。
+
+就 AccuFFRangio 而言，其现有验证证据仍集中于术前诊断场景。前瞻性多中心 ACCURATE 研究在 5 个中心的 304 支血管中实时计算 AccuFFRangio 并与盲法测量的导丝 FFR 比较，相关系数为 0.89，平均差值为 0.01±0.06，诊断准确率为 95.07%（95%CI 91.99%～97.21%），AUC 为 0.972[54]；在 101 例慢性冠脉综合征患者中，基线与充血条件下计算所得 AccuFFRangio 与导丝 FFR 的相关系数均为 0.68，诊断准确率分别为 94.9% 和 95.9%[56]，提示其计算结果对是否采用充血造影条件相对不敏感，但该结论同样有待术后场景的专门验证。目前 AccuFFRangio 在支架植入后与导丝 FFR 直接比较的诊断学证据仍然有限，已发表的术后数据多为预后关联性研究，如药物涂层球囊治疗后即刻 AccuFFRangio 对 2 年靶血管失败具有预测价值[新增2]。因此，即使 AccuFFR 相关指标在部分术后队列中与临床结局相关，在缺乏专门术后诊断验证的前提下，仍不能默认其术后测量性能与其他 Angio-FFR 平台等同。总体而言，基于终末造影直接计算的 QFR、vFFR 与 caFFR 目前可用于研究性评价 PCI 术后心外膜血管的功能状态，其常规临床应用仍受制于终末造影的可分析率与边界条件依赖；AccuFFRangio 的术后应用则更需以针对性的术后诊断验证研究作为前提。
+
+
+────────────────────────────────────────────────────────
+参考文献（本小节引用，共 12 条）
+────────────────────────────────────────────────────────
+
+【沿用原稿编号｜作者列表请以您原参考文献表为准】
+
+[51] Xu B, Tu S, Qiao S, et al. Diagnostic accuracy of angiography-based
+     quantitative flow ratio measurements for online assessment of coronary
+     stenosis (FAVOR II China). J Am Coll Cardiol. 2017;70(25):3077-3087.
+     doi:10.1016/j.jacc.2017.10.035
+
+[52] Fearon WF, Achenbach S, Engstrom T, et al. Accuracy of fractional flow
+     reserve derived from coronary angiography (FAST-FFR).
+     Circulation. 2019;139(4):477-484.
+     doi:10.1161/CIRCULATIONAHA.118.037350
+
+[53] Wang, 等. The diagnostic performance of AccuFFRangio for evaluating
+     coronary artery stenosis under different computational conditions.
+     Quant Imaging Med Surg. 2023;13(4):2496-2506.
+     doi:10.21037/qims-22-893
+
+[54] Diagnostic accuracy of computational fluid dynamics-based fractional
+     flow reserve derived from coronary angiography: the ACCURATE study.
+     J Am Heart Assoc. 2025;14(1):e035672.
+     doi:10.1161/JAHA.124.035672
+
+[55] Diagnostic performance of angiography-based fractional flow reserve for
+     functional evaluation of coronary artery stenosis.
+     Front Cardiovasc Med. 2021;8:714077.
+     doi:10.3389/fcvm.2021.714077   （PMID: 34712703）
+
+[56] Li C, Hu Y, Wang J, Pan C, Lu H, Wu Y, Chen Z, Pei Z, Shen L, He J,
+     Leng X, Xiang J, Ge J. Are baseline conditions of coronary arteries
+     sufficient for calculating angio-based index of microcirculatory
+     resistance and fractional flow reserve?
+     Quant Imaging Med Surg. 2023;13(9):6215-6227.   （PMID: 37711819）
+
+[57] Rubimbura V, Guillon B, Fournier S, Amabile N, et al. Quantitative flow
+     ratio virtual stenting and post stenting correlations to post stenting
+     fractional flow reserve measurements from the DOCTORS (Does Optical
+     Coherence Tomography Optimize Results of Stenting) study population.
+     Catheter Cardiovasc Interv. 2020;96(6):1145-1153.
+     doi:10.1002/ccd.28615
+
+[58] Masdjedi K, van Zandvoort LJ, Balbi MM, Nuis RJ, Wilschut J, Diletti R,
+     de Jaegere PP, Zijlstra F, Van Mieghem NM, Daemen J. Validation of novel
+     3-dimensional quantitative coronary angiography based software to
+     calculate fractional flow reserve post stenting (FAST POST).
+     Catheter Cardiovasc Interv. 2020;98(4):671-677.
+     doi:10.1002/ccd.29311
+
+[59] Agreement of angiography-derived and wire-based fractional flow reserves
+     in percutaneous coronary intervention.
+     Front Cardiovasc Med. 2021;8:654392.
+     doi:10.3389/fcvm.2021.654392   （PMID: 33969017）
+
+[61] Clinical implication of quantitative flow ratio after percutaneous
+     coronary intervention for 3-vessel disease (SYNTAX II).
+     JACC Cardiovasc Interv. 2019;12(20):2079-2088.
+     doi:10.1016/j.jcin.2019.08.009
+
+【新增两篇｜请按您参考文献表的顺序编码制赋予正式编号】
+
+[新增1] Terentes-Printzios D, Gkini KP, Oikonomou D, Gardikioti V,
+     Aznaouridis K, Dima I, Tsioufis K, Vlachopoulos C. Prognostic value of
+     post-PCI angiography-derived fractional flow reserve: a systematic
+     review and meta-analysis of cohort studies.
+     J Pers Med. 2023;13(8):1251.
+     doi:10.3390/jpm13081251
+
+[新增2] Tang Y, Hu Y, Qin J, et al. Prognostic value of angiography-derived
+     fractional flow reserve and translesion gradient after drug-coated
+     balloon angioplasty.
+     Quant Imaging Med Surg. 2025;15(6):5739-5751.
+     doi:10.21037/qims-24-2238
+
+
+────────────────────────────────────────────────────────
+使用说明
+────────────────────────────────────────────────────────
+
+1. 正文中的方括号编号在排版时请设为上标格式。
+2. 原稿 [50]（虚拟功能学指数）与 [60]（residual QFR 敏感度 44%）已删除，
+   如全文其他小节未再引用这两条，请从参考文献表中一并移除。
+3. [新增1]、[新增2] 两条需按顺序编码制插入并触发全文重新编号；
+   若使用 EndNote/Zotero，插入后自动重排即可。
+4. 待复核三处：
+   - [56] 的诊断准确率 94.9% / 95.9%（本次仅取得间接来源）及该文 DOI；
+   - [55] 的相关系数 0.83 与 AUC 0.954（本次仅取得间接来源）；
+   - [51] 的出处期刊 —— FAVOR II China 主报告为 J Am Coll Cardiol
+     2017;70(25):3077-3087；若您原表指向 Circ Cardiovasc Interv，
+     那是 FAVOR II Europe-Japan，请核对是否混淆。
