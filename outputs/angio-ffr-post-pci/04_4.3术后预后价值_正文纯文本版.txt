@@ -1,0 +1,91 @@
+4.3　术后 Angio-FFR 的预后价值
+
+　　术后 Angio-FFR 的预后研究关注两个递进的问题：其数值能否在 PCI 完成后识别远期事件高风险患者，以及这种关联能否跨平台、跨人群和跨终点保持稳定。就第一个问题而言，现有队列证据具有相当的一致性。HAWKEYE 研究纳入 602 例患者的 751 支血管，校正混杂后术后 Angio-FFR≤0.89 与 2 年血管导向复合终点独立相关（校正 HR 2.91）[62]；FAST Outcome 研究纳入 748 例患者的 832 支血管，术后指标较低者 5 年靶血管失败率更高[64]；另一项 136 例患者 159 支血管的队列亦显示术后指标较低者 9 个月靶血管失败率升高[65]。一项纳入 13 项队列研究、6961 例患者和 9719 支血管的系统综述及荟萃分析进一步汇总了这一关联：被各研究定义为术后 Angio-FFR 异常者的总体心血管事件风险显著升高（合并 HR 4.13，95%CI 2.92～5.82），连续变量分析中术后 Angio-FFR 每升高 0.10 与后续冠状动脉事件风险降低相关（HR 0.42，95%CI 0.25～0.71）[66]。随机试验队列的事后分析亦显示，术后残余功能异常者的远期主要不良心血管事件发生率高于功能结果良好者[67]；但该分析并非按术后 Angio-FFR 随机分组，只能解释为分层关联而非因果比较。
+
+　　更值得注意的是这一关联的解剖学来源，它揭示了术后功能学评估的信息增量所在。HAWKEYE 研究中，术后 Angio-FFR 低值的来源仅约 13% 位于支架段内，其余分别表现为支架外局灶残余、弥漫性压力损失或二者混合[62]，这一分布与 3.1 节基于 iFR 回撤的来源分析结果一致。在此基础上，有研究将术后回撤曲线转化为可量化的二维残余病变模式（局灶/弥漫 × 有无显著梯度），2 年血管导向复合结局由"局灶且无显著梯度"型的 1.4% 递增至"弥漫伴显著梯度"型的 8.5%，而单纯目测分型不具预后价值；将残余模式加入临床模型后判别能力显著提高（C 指数由 0.68 升至 0.77，P=0.008）[63]。可见术后功能学评价相对于解剖学评价的增量，主要在于刻画支架外残余病变的空间分布与严重程度，其供血范围依赖性亦与 4.1 节的血管特异性发现一致[42]。
+
+　　然而，关联的稳定性远不如关联本身稳固。荟萃回归提示，随访时间较长和 ACS 患者比例较高均与合并效应减弱相关[66]；由于该分析以研究而非个体患者为单位，其结果只能用于解释研究间异质性，不能据此推断个体水平的时间效应或 ACS 交互作用。更直接的挑战来自阴性证据：一项纳入 365 例患者 422 支血管、同时测量术后 Angio-FFR 与有创 FFR 的研究显示，术后 Angio-FFR 系统性高估有创 FFR 达 0.052，二者相关系数仅为 0.424；多因素分析中有创 FFR 与靶血管失败独立相关，而术后 Angio-FFR 经校正后未显示独立预后关联，亦未能确定稳定的风险切点[68]。与之呼应的是，各研究报告的最佳切点（0.87、0.89、0.90 等）多由本队列数据驱动，缺乏跨队列的一致性[62,69,70]。上述不一致的可能来源包括研究人群、造影采集质量、参照测量方法、随访终点及计算算法的差异，但现有研究尚不能确定各因素的具体贡献。由于不同实现方案在血管重建、血流速度估计、压力边界条件及算法细节上并不相同，其术后测量偏倚与预后判别能力可能具有系统性差异，因此某一队列的阈值、诊断性能与效应量不宜未经验证直接移用。
+
+　　现有证据的人群构成同样限制了其解释范围。球囊治疗人群提供了较早的证据：一项纳入 169 例接受药物涂层球囊或普通球囊治疗患者的研究中，术后 Angio-FFR 每升高 0.10 与 2 年 MACE 风险降低相关（HR 0.33，95%CI 0.22～0.48），而残余直径狭窄程度和最小管腔直径未显示独立预后关联[69]；另一项 218 例研究显示术后 Angio-FFR≤0.89 者的 2 年靶血管失败率显著高于>0.89 者（14.3% 比 2.8%），在模型中加入跨病变功能梯度后判别能力进一步提高[70]。但球囊治疗后的残余狭窄、血管弹性回缩与夹层构成了与支架植入后并不相同的功能学环境，其阈值与效应量不能直接外推至支架 PCI 人群。支架植入人群中规模最大的证据来自一项纳入 1297 例直接 PCI 的 STEMI 患者队列：依据术后即刻 Angio-FFR 与造影衍生微循环阻力指数将患者分为功能正常、心外膜功能异常、微循环功能异常和混合功能异常四组，中位随访 35 个月时混合功能异常组的 MACE、全因死亡、心血管死亡及心力衰竭再住院发生率均最高，多因素分析中 Angio-FFR 每升高 0.01 与较低的事件风险相关（HR 0.948，95%CI 0.914～0.983），微循环阻力指数亦与预后独立相关[71]。该研究为心外膜压力指标与微循环阻力指标的联合风险分层提供了初步证据，但其人群限于 STEMI 直接 PCI，且采用联合评价，不能直接回答术后 Angio-FFR 在择期支架植入患者中的独立预后价值。
+
+　　综合而言，理解现有证据的关键在于区分预后关联、测量有效性与干预有效性三个层面。现有研究主要证明术后 Angio-FFR 的数值或分型与随访事件相关，尚未验证依据该指标实施追加干预能否改善结局；TARGET-FFR 评价的是有创 FFR 指导的术后优化，并不能直接证明 Angio-FFR 指导策略有效[46]，而部分队列中未观察到独立预后关联的结果[68]更提示，关联的存在并不等同于该指标可用于指导决策。在此前提下，现有证据的外推边界可归纳为三个方面。其一是人群与 PCI 指导方式的缺口：现有队列主要来自造影指导、FFR 指导或混合指导人群，尚缺乏在 OCT 指导 PCI 患者中直接评价 Angio-FFR 增量预后价值的研究，择期支架植入人群的专门术后验证亦不充分。其二是结局终点的缺口：既往研究多采用血管导向复合终点、靶血管失败或 MACE 等器械相关终点，对心绞痛相关住院、心力衰竭住院及其他更广泛患者相关结局的评价较少，现有证据能否外推至包含非血管特异性事件的复合终点仍不确定。其三是证据层级的局限：多数研究为回顾性队列、随机试验事后分析或单中心研究，阈值多由本队列数据驱动，缺乏统一阈值、外部验证及以临床结局为主要终点的 Angio-FFR 指导干预试验。因此，现有证据主要支持术后 Angio-FFR 与远期风险之间的关联，而其在 OCT 指导 PCI 人群中的独立及增量预后价值仍缺乏直接验证。此外，PCI 术后残余风险并不完全由心外膜压力损失解释——即使术后心外膜功能指标相对良好，微循环阻力异常仍可能存在并与不良结局相关[71]。这一互补性提示了下一步的讨论方向，下一章将进一步梳理 Angio-IMR 的技术验证及其术后预后证据。
+
+
+────────────────────────────────────────────────────────
+参考文献（本小节引用）
+────────────────────────────────────────────────────────
+
+【沿用原稿编号｜作者信息以您原参考文献表为准】
+
+[42] （4.1 节交叉引用，沿用原编号）
+
+[46] （TARGET-FFR，沿用原编号）
+
+[62] Biscaglia S, Tebaldi M, Brugaletta S, et al. Prognostic value of QFR
+     measured immediately after successful stent implantation: the
+     international multicenter prospective HAWKEYE study.
+     JACC Cardiovasc Interv. 2019;12(20):2079-2088.
+     doi:10.1016/j.jcin.2019.06.003
+
+[63] Prognostic implications of quantitative flow ratio-derived physiological
+     2-dimensional residual disease patterns after stenting.
+     JACC Cardiovasc Interv. 2022（卷期页请以原表为准）.
+
+[64] Neleman T, et al. The prognostic value of angiography-based vessel
+     fractional flow reserve after percutaneous coronary intervention:
+     the FAST Outcome study.
+     Int J Cardiol. 2023;373:33-38.
+
+[65] Prognostic value of coronary angiography-derived fractional flow reserve
+     immediately after stenting.
+     Front Cardiovasc Med. 2022;9:834553.
+     doi:10.3389/fcvm.2022.834553   （PMID: 35387443）
+
+[66] Terentes-Printzios D, Gkini KP, Oikonomou D, Gardikioti V,
+     Aznaouridis K, Dima I, Tsioufis K, Vlachopoulos C. Prognostic value of
+     post-PCI angiography-derived fractional flow reserve: a systematic
+     review and meta-analysis of cohort studies.
+     J Pers Med. 2023;13(8):1251.
+     doi:10.3390/jpm13081251
+
+[67] （随机试验队列事后分析——本次未能核实，详见核验说明）
+
+[68] Correlation and relative prognostic power of post-percutaneous coronary
+     intervention fractional flow reserve and quantitative flow ratio.
+     J Am Heart Assoc. 2025.
+     doi:10.1161/JAHA.124.040969
+
+[69] Angiography-based fractional flow reserve for the prediction of clinical
+     outcomes after drug-coated balloon or plain old balloon angioplasty.
+     Cardiovasc Drugs Ther. 2024.
+     doi:10.1007/s10557-024-07575-z   （PMID: 38805160）
+
+[70] Tang Y, Hu Y, Qin J, et al. Prognostic value of angiography-derived
+     fractional flow reserve and translesion gradient after drug-coated
+     balloon angioplasty.
+     Quant Imaging Med Surg. 2025;15(6):5739-5751.
+     doi:10.21037/qims-24-2238
+
+[71] Predictive value of combining angio-based index of microcirculatory
+     resistance and fractional flow reserve in patients with STEMI.
+     Can J Cardiol. 2025.   （PMID: 39922306）
+
+
+────────────────────────────────────────────────────────
+必读：上一小节的一处引文更正
+────────────────────────────────────────────────────────
+
+上一小节（术后计算的技术可行性及验证边界）中，我曾给出
+
+    [61] JACC Cardiovasc Interv. 2019;12(20):2079-2088.
+         doi:10.1016/j.jcin.2019.08.009
+
+页码有误。2079-2088 属于本小节的 HAWKEYE 研究[62]，二者同刊同卷同期。
+正确页码为：
+
+    [61] Clinical implication of quantitative flow ratio after percutaneous
+         coronary intervention for 3-vessel disease (SYNTAX II).
+         JACC Cardiovasc Interv. 2019;12(20):2064-2075.
+         doi:10.1016/j.jcin.2019.08.009
+
+DOI 与 968/771（79.6%）等数据均无误，仅页码需更正。
